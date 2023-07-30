@@ -7,12 +7,20 @@
 
 ## Week 2
 - Davis
+  - 
+  - 
 
 ## Week 3
 - Davis
+  - 
+  - 
 
 ## Week 4
 - Davis
+  - 
+  - 
 
 ## Week 5
 - Davis
+  - 
+  - 
