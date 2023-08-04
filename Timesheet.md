@@ -8,8 +8,9 @@
 
 ## Week 2
 - Davis
-  - 
-  - 
+  - Thursday, August 3rd 2023
+  - 3:48pm-3:59pm, 5:10pm-5:15pm, 9:53pm - 11:54pm
+  - Cleaned up some code (spelling and spacing), created forms, added some CRUD functionality to a form
 
 ## Week 3
 - Davis
