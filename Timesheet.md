@@ -15,8 +15,8 @@
 ## Week 3
 - Davis
   - Saturday, August 12th 2023
-  - 9:51pm-
-  - 
+  - 9:51pm-11-53pm
+  - Created some methods for creating the gear, but needs some work to start functioning. Created some test gear templates that should be used to test out the gear creation menu
 
 ## Week 4
 - Davis
