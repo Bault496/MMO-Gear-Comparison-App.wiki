@@ -14,7 +14,8 @@
 
 ## Week 3
 - Davis
-  - 
+  - Saturday, August 12th 2023
+  - 9:51pm-
   - 
 
 ## Week 4
