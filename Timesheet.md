@@ -32,5 +32,6 @@
 
 ## Week 6
 - Davis
-  - 
+  - Thursday, August 31st 2023
+  - 3:11am - 
   - 
