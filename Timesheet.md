@@ -26,7 +26,7 @@
 
 ## Week 5
 - Davis
-  - (Forgot to do this week 5, doing the time required instead on week 6)
+  - Thursday, August 31st 2023 (Forgot to do this week 5, doing the time required instead on week 6)
   - 
 
 ## Week 6
