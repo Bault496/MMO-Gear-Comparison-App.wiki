@@ -33,5 +33,5 @@
 ## Week 6
 - Davis
   - Thursday, August 31st 2023
-  - 3:11am - 
-  - 
+  - 3:11am - 5:15am
+  - Finished up gear comparison form and its enhancements. Fixed the labels in the gear comparison form, let the user know they created the gear and a clear button for the Create Gear form. Also talked with my partner to plan the future issues and helped each other with the code.
