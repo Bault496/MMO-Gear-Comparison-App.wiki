@@ -27,7 +27,8 @@
 ## Week 5
 - Davis
   - Thursday, August 31st 2023 (Forgot to do this week 5, doing the time required instead on week 6)
-  - 
+  - 12:59am - 3:11am
+  - Getting the compare gear form set up, fixing the gear class to add a ToString() method to properly display gear names in combo boxes instead of the class names. Created some methods for compare gear, needs to worked on to as intended.
 
 ## Week 6
 - Davis
